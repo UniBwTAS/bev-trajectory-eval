@@ -1,0 +1,25 @@
+# SPDX-FileCopyrightText: 2026 Leon Pohl <leon.pohl@unibw.de>
+# SPDX-FileCopyrightText: 2026 Martin Frauendorfer
+#
+# SPDX-License-Identifier: Apache-2.0
+
+cff-version: 1.2.0
+message: "If you use this repository, please cite the software artifact and update the citation once the paper or arXiv version is available."
+title: "bev-trajectory-eval"
+type: software
+authors:
+  - family-names: "Frauendorfer"
+    given-names: "Martin"
+  - family-names: "Pohl"
+    given-names: "Leon"
+    email: "leon.pohl@unibw.de"
+license: "Apache-2.0"
+abstract: "Standalone reproduction package for the BEV-based trajectory evaluation workflow used in the ICVES submission on safety-oriented trajectory ranking from BEV perception outputs."
+keywords:
+  - autonomous driving
+  - bird's-eye view
+  - trajectory evaluation
+  - BEVFusion
+  - reproducibility
+repository-code: "https://github.com/UniBwTAS/bev-trajectory-eval"
+version: "0.1.0"
